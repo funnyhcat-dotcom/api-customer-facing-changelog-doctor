@@ -1,0 +1,49 @@
+{
+  "name": "api-customer-facing-changelog-doctor",
+  "version": "0.1.0",
+  "description": "Audit customer-facing API changelogs for dates, impact, action required, breaking changes, migration links, rollout, examples, deprecations, subscriptions, and support paths.",
+  "type": "module",
+  "bin": {
+    "api-customer-facing-changelog-doctor": "bin/api-customer-facing-changelog-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-customer-facing-changelog-doctor.js examples/good.md --min-score 90 && node bin/api-customer-facing-changelog-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": [
+    "api",
+    "changelog",
+    "release-notes",
+    "documentation",
+    "customer-facing",
+    "cli",
+    "developer-tools"
+  ],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "docs/",
+    "assets/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/funnyhcat-dotcom/api-customer-facing-changelog-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/funnyhcat-dotcom/api-customer-facing-changelog-doctor/issues"
+  },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-customer-facing-changelog-doctor#readme",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": "./src/index.js"
+  }
+}
